@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>My Journey in Detail</title>
+	<link rel="stylesheet" href="bootstrap-grid.css" type="text/css">
+	<link rel="stylesheet" href="styles.css" type="text/css">
+	<link href="https://fonts.googleapis.com/css2?family=Inknut+Antiqua:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+	<style>
+		body {
+			margin: 0;
+			padding: 0;
+			font-family: 'Inknut Antiqua', serif;
+			background-color: #fff;
+		}
+
+		.project-container {
+			background-color: white;
+			max-width: 1200px;
+			margin: 0 auto;
+			box-shadow: 0 0 30px rgba(0,0,0,0.1);
+		}
+
+		nav ul {
+			list-style: none;
+			display: flex;
+			justify-content: center;
+			gap: 40px;
+			background-color: #824c06;
+			padding: 20px 0;
+			margin: 0;
+		}
+
+		nav ul li a {
+			color: white;
+			text-decoration: none;
+			font-weight: 600;
+		}
+
+		nav ul li a:hover {
+			text-decoration: underline;
+		}
+
+		.image-banner {
+			position: relative;
+			width: 100vw;
+			left: 50%;
+			right: 50%;
+			margin-left: -50vw;
+			margin-right: -50vw;
+			overflow: hidden;
+		}
+
+		.banner-img {
+			width: 100%;
+			height: 450px;
+			object-fit: cover;
+			object-position: center;
+		}
+
+		.project-title {
+			position: absolute;
+			top: 50%;
+			left: 50%;
+			transform: translate(-50%, -50%);
+			color: white;
+			font-size: 48px;
+			font-weight: bold;
+			text-align: center;
+			text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+		}
+
+		.breadcrumb {
+			padding: 20px;
+			background-color: #f8f9fa;
+			font-family: 'IBM Plex Mono', monospace;
+			font-size: 14px;
+		}
+
+		.breadcrumb a {
+			color: black;
+			text-decoration: none;
+		}
+
+		.breadcrumb a:hover {
+			text-decoration: underline;
+		}
+
+		section.project {
+			padding: 60px 80px;
+			line-height: 1.8;
+		}
+
+		section.project h2 {
+			font-size: 28px;
+			margin-bottom: 20px;
+			color: #824c06;
+		}
+
+		section.project.blue {
+			background-color: #824c06;
+			color: white;
+		}
+
+		.button {
+			border: 2px solid #824c06;
+			padding: 10px 24px;
+			border-radius: 25px;
+			text-decoration: none;
+			color: #824c06;
+			font-weight: 600;
+			display: inline-block;
+			margin-top: 30px;
+			transition: all 0.3s ease;
+		}
+
+		.button:hover {
+			background-color: #824c06;
+			color: #fff;
+		}
+
+		.project-slider {
+			position: relative;
+			width: 100%;
+			overflow: hidden;
+		}
+
+		.slider-container {
+			display: flex;
+			transition: transform 0.5s ease;
+			width: 300%;
+		}
+
+		.slider-slide {
+			width: 33.33%;
+			flex-shrink: 0;
+		}
+
+		.slider-slide img {
+			width: 100%;
+			height: 500px;
+			object-fit: cover;
+		}
+
+		.slider-controls {
+			position: absolute;
+			bottom: 20px;
+			left: 50%;
+			transform: translateX(-50%);
+			display: flex;
+			gap: 10px;
+		}
+
+		.slider-dot {
+			width: 10px;
+			height: 10px;
+			background-color: rgba(255,255,255,0.5);
+			border-radius: 50%;
+			cursor: pointer;
+			transition: background-color 0.3s;
+		}
+
+		.slider-dot.active {
+			background-color: white;
+		}
+
+		.slider-toggle {
+			display: none;
+		}
+
+		#slide1:checked ~ .slider-container {
+			transform: translateX(0);
+		}
+		#slide2:checked ~ .slider-container {
+			transform: translateX(-33.33%);
+		}
+		#slide3:checked ~ .slider-container {
+			transform: translateX(-66.66%);
+		}
+
+		footer {
+			background-color: #824c06;
+			text-align: center;
+			color: white;
+			padding: 40px 0;
+			margin-top: 50px;
+		}
+	</style>
+</head>
+
+<body>
+	<nav>
+		<ul>
+			<li><a href="index.html#contact">contact</a></li>
+			<li>memories</li>
+			<li>journey</li>
+			<li class="empty"></li>
+			<li>friends</li>
+			<li><a href="https://www.instagram.com/nadyazltaa?igsh=NnhzdWJmMm1mb3du" target="_blank">Instagram</a></li>
+			<li>linkedin</li>
+		</ul>
+	</nav>
+
+	<div class="project-container">
+
+		<div class="image-banner">
+			<img src="WhatsApp Image 2025-12-26 at 15.20.14.jpeg" alt="My Pesantren Journey" class="banner-img">
+			<h1 class="project-title">✧ My Pesantren Journey ✧</h1>
+		</div>
+
+		<div class="breadcrumb">
+			<a href="index.html">Home</a> / My Pesantren Journey
+		</div>
+
+		<section class="project">
+			<h2>Awal</h2>
+			<p>
+			Perjalananku di pesantren dimulai dengan rasa asing dan rindu rumah.
+			Hari-hari awal terasa berat — bangun sebelum subuh, jadwal yang padat, dan aturan yang harus ditaati.
+			Namun perlahan aku belajar, bahwa semua itu adalah bagian dari proses.
+			Pesantren mengajarkanku arti sabar, disiplin, dan bertahan dalam kesederhanaan.
+			</p>
+		</section>
+
+		<section class="project blue">
+			<h2>Hari-Hari di Pondok</h2>
+			<p>
+			Hari-hari di pondok diisi dengan doa, belajar, dan kebersamaan.
+			Canda bersama teman sekamar, berbagi cerita sebelum tidur, dan saling menguatkan saat lelah.
+			Meski sederhana, justru di situlah aku merasa ditempa dan tumbuh.
+			Pesantren bukan hanya tempat belajar, tapi tempat membentuk hati.
+			</p>
+		</section>
+
+		<section class="project">
+			<h2>Learning and Growing</h2>
+			<p>
+			Pesantren mengajarkanku banyak hal tentang kehidupan.
+			Bukan hanya ilmu, tapi juga tentang keikhlasan, tanggung jawab, dan menghargai waktu.
+			Dari bangun pagi hingga kembali terlelap, semuanya terasa penuh makna.
+			Sekarang, saat aku melangkah di luar pondok, pelajaran itu tetap aku bawa dalam setiap langkah.
+			</p>
+		</section>
+
+		<section class="project blue">
+			<h2>The Meaning of Pesantren</h2>
+			<p>
+			Pesantren bukan sekadar tempat tinggal sementara.
+			Ia adalah rumah kedua, tempat kenangan tumbuh, dan doa-doa dipanjatkan bersama.
+			Rindu pada pesantren bukan hanya rindu tempatnya, tapi rindu pada kebersamaan, ketenangan, dan kesederhanaannya.
+			Setiap kenangan di sana akan selalu hidup, meski jarak kini memisahkan.
+			</p>
+		</section>
+
+		<section class="project">
+			<h2>Moments That Stay</h2>
+			<div class="project-slider">
+				<input type="radio" name="slider" id="slide1" class="slider-toggle" checked>
+				<input type="radio" name="slider" id="slide2" class="slider-toggle">
+				<input type="radio" name="slider" id="slide3" class="slider-toggle">
+				
+				<div class="slider-container">
+					<div class="slider-slide">
+						<img src="WhatsApp Image 2025-12-26 at 18.25.36.jpeg" alt="Moment 1">
+					</div>
+					<div class="slider-slide">
+						<img src="WhatsApp Image 2025-12-26 at 14.44.10.jpeg" alt="Moment 2">
+					</div>
+					<div class="slider-slide">
+						<img src="WhatsApp Image 2025-12-26 at 14.56.11.jpeg" alt="Moment 3">
+					</div>
+				</div>
+
+				<div class="slider-controls">
+					<label for="slide1" class="slider-dot"></label>
+					<label for="slide2" class="slider-dot"></label>
+					<label for="slide3" class="slider-dot"></label>
+				</div>
+			</div>
+
+			<a href="index.html" class="button">Back</a>
+		</section>
+	</div>
+
+	<footer id="contact">
+		<h2>Forever in prayers<br>for my pesantren friends<br>Afdhaluyusuf@gmail.com</h2>
+		<p>written with longing by AFDHALU YUSUF 2025</p>
+	</footer>
+
+	<script>
+	const dots = document.querySelectorAll('.slider-dot');
+	const slides = document.querySelectorAll('.slider-toggle');
+	let current = 0;
+
+	setInterval(() => {
+	  slides[current].checked = false;
+	  current = (current + 1) % slides.length;
+	  slides[current].checked = true;
+	}, 4000);
+	</script>
+</body>
+</html>
